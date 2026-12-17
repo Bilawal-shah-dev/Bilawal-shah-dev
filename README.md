@@ -24,8 +24,15 @@ Update the project links and add new screenshots as each product becomes public.
 </p>
 
 <p align="center">
-  <a href="https://github.com/Bilawal-shah-dev"><img src="https://komarev.com/ghpvc/?username=Bilawal-shah-dev&style=for-the-badge&color=0891b2&label=PROFILE+VIEWS" alt="Profile views" /></a>
-  <a href="mailto:Bilawalshah78924@gmail.com"><img src="https://img.shields.io/badge/Let's%20Connect-Email-DC2626?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/Bilawal-shah-dev">
+    <img src="https://komarev.com/ghpvc/?username=Bilawal-shah-dev&style=for-the-badge&color=0891b2&label=PROFILE+VIEWS" alt="Profile views" />
+  </a>
+  <a href="mailto:Bilawalshah78924@gmail.com">
+    <img src="https://img.shields.io/badge/Let's%20Connect-Email-DC2626?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://wa.me/923201179421?text=Hi%20Bilawal%2C%20let%27s%20connect!" target="_blank">
+    <img src="https://img.shields.io/badge/Let's%20Connect-WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
+  </a>
 </p>
 
 ---
@@ -378,6 +385,11 @@ finances, and operations — with a system that can grow alongside their organiz
   <a href="https://github.com/Bilawal-shah-dev">
     <img src="https://img.shields.io/badge/GitHub-Bilawal--shah--dev-181717?style=for-the-badge&logo=github&logoColor=white" alt="Bilawal on GitHub" />
   </a>
+  <a href="https://wa.me/923201179421?text=Hi%20Bilawal%2C%20I%20want%20to%20connect."
+   target="_blank">
+  <img src="https://img.shields.io/badge/WhatsApp-Message%20Me-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"
+       alt="WhatsApp Bilawal" />
+</a>
 </p>
 
 <p align="center">📍 Karachi, Pakistan</p>
