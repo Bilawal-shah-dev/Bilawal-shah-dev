@@ -286,6 +286,12 @@ finances, and operations — with a system that can grow alongside their organiz
     <img src="https://img.shields.io/badge/GitHub-View%20Source-181717?style=for-the-badge&logo=github&logoColor=white" alt="Shaheen Shinwari source code" />
   </a>
 </p>
+<p align="center">
+  <a href="https://github.com/Bilawal-shah-dev/shaheen-shinwari">
+     <img width="1348" height="592" alt="image" src="https://github.com/user-attachments/assets/90111b10-45d7-457c-83b3-9885a8ec52f1"  alt="Shaheen Shinwari Website page preview"  />
+  </a>
+
+
 
 <h3 align="center">📝 Laravel Todo Application</h3>
 <p align="center">A task-management application demonstrating Laravel backend development and CRUD operations.</p>
