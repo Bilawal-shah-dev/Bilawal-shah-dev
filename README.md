@@ -57,6 +57,253 @@ Update the project links and add new screenshots as each product becomes public.
 
 ---
 
+
+<h2 align="center">💚 Helping People &amp; Businesses Go Digital</h2>
+<h3 align="center">Free Websites for Small Businesses — A Digitalization Initiative</h3>
+
+<p align="center">
+  I also want to use my development skills to help people and small businesses establish their digital presence.
+  Many shops, restaurants, bakeries, salons, and local businesses have something valuable to offer,
+  but do not yet have a website or an easy way to present themselves online.
+</p>
+
+<p align="center">
+  As my way of contributing, I offer to design and build websites <b>free of charge</b> for small businesses.
+  The aim is to help more people get online, reach customers, present their work professionally,
+  and take the next step towards digital growth.
+</p>
+
+<p align="center"><b>How it works</b></p>
+
+<p align="center">
+  1. 📩 Share your business name and what you do.<br />
+  2. 🖼️ Provide your logo, photos, menu or price list, and contact details.<br />
+  3. 🛠️ I design and develop the website and share a preview.<br />
+  4. 🌐 After your approval, the website can be published online.
+</p>
+
+<p align="center">
+  <a href="mailto:Bilawalshah78924@gmail.com?subject=Free%20website%20for%20my%20business&body=Hi%20Bilawal%2C%0A%0ABusiness%20name%3A%0AWhat%20my%20business%20does%3A%0ACity%2FArea%3A%0AContact%20details%3A">
+    <img src="https://img.shields.io/badge/Request%20a%20Free%20Website-Email%20Me-F97316?style=for-the-badge&logo=gmail&logoColor=white" alt="Request a free website" />
+  </a>
+</p>
+
+<p align="center">
+  <sub>The website design and development are free. A custom domain, paid hosting, or other third-party services may have separate costs, which should be agreed with the business owner.</sub>
+</p>
+
+<p align="center"><b>My belief:</b> Digitalization should create opportunities for everyone — not only large companies.</p>
+
+---
+
+
+<h2 align="center">🛠️ Software Engineering | Technologies & Technical Skills</h2>
+
+<p align="center">
+  Pursuing Software Engineering through HDSE & ACCP AI+ at Aptech,
+  while developing real-world software applications and digital products.
+  My focus is on practical engineering, full-stack development,
+  application architecture, and turning ideas into working products.
+</p>
+
+<!-- ====================================================== -->
+<!-- SECTION 1: PRACTICAL EXPERIENCE & ACTIVE DEVELOPMENT -->
+<!-- ====================================================== -->
+
+<h2 align="center">💻 Technologies & Skills I Work With</h2>
+
+<p align="center">
+  Technologies I have used in coursework, practical projects,
+  website development, and ongoing application development.
+</p>
+
+<h3 align="center">💻 Programming Languages, Markup & Data Formats</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/JSX-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="JSX" />
+  <img src="https://img.shields.io/badge/TSX-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TSX" />
+  <img src="https://img.shields.io/badge/XML-FF6600?style=for-the-badge&logo=xml&logoColor=white" alt="XML" />
+  <img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white" alt="JSON" />
+  <img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white" alt="Markdown" />
+</p>
+
+<h3 align="center">🎨 Frontend Development</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
+  <img src="https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white" alt="jQuery" />
+  <img src="https://img.shields.io/badge/Responsive_Design-0EA5E9?style=for-the-badge" alt="Responsive Design" />
+  <img src="https://img.shields.io/badge/JSX_Development-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="JSX Development" />
+  <img src="https://img.shields.io/badge/UI%2FUX_Design-FF61F6?style=for-the-badge" alt="UI UX Design" />
+  <img src="https://img.shields.io/badge/Progressive_Web_Apps-5A0FC8?style=for-the-badge" alt="Progressive Web Apps" />
+</p>
+
+<h3 align="center">⚙️ Backend Development & Frameworks</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS" />
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
+  <img src="https://img.shields.io/badge/REST_APIs-0F766E?style=for-the-badge" alt="REST APIs" />
+  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
+  <img src="https://img.shields.io/badge/Backend_Development-334155?style=for-the-badge" alt="Backend Development" />
+</p>
+
+<h3 align="center">🗄️ Databases & Data Management</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Database_Design-2563EB?style=for-the-badge" alt="Database Design" />
+  <img src="https://img.shields.io/badge/Relational_Databases-2563EB?style=for-the-badge" alt="Relational Databases" />
+  <img src="https://img.shields.io/badge/Data_Management-0F766E?style=for-the-badge" alt="Data Management" />
+</p>
+
+<h3 align="center">🔐 Application Development & API Engineering</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/REST_API_Development-16A085?style=for-the-badge" alt="REST API Development" />
+  <img src="https://img.shields.io/badge/API_Integration-0891B2?style=for-the-badge" alt="API Integration" />
+  <img src="https://img.shields.io/badge/Authentication-2563EB?style=for-the-badge" alt="Authentication" />
+  <img src="https://img.shields.io/badge/Authorization-7C3AED?style=for-the-badge" alt="Authorization" />
+  <img src="https://img.shields.io/badge/RBAC-0F766E?style=for-the-badge" alt="Role Based Access Control" />
+  <img src="https://img.shields.io/badge/Business_Logic-334155?style=for-the-badge" alt="Business Logic" />
+</p>
+
+<h3 align="center">🤖 AI & Intelligent Application Integration</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/Generative_AI-9333EA?style=for-the-badge" alt="Generative AI" />
+  <img src="https://img.shields.io/badge/AI_API_Integration-7C3AED?style=for-the-badge" alt="AI API Integration" />
+  <img src="https://img.shields.io/badge/Prompt_Engineering-0F766E?style=for-the-badge" alt="Prompt Engineering" />
+  <img src="https://img.shields.io/badge/AI--Assisted_Development-2563EB?style=for-the-badge" alt="AI Assisted Development" />
+</p>
+
+<h3 align="center">🔧 Developer Tools & Design Software</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code" />
+  <img src="https://img.shields.io/badge/pnpm-F69220?style=for-the-badge&logo=pnpm&logoColor=white" alt="pnpm" />
+  <img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="npm" />
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
+  <img src="https://img.shields.io/badge/Adobe_XD-FF61F6?style=for-the-badge&logo=adobexd&logoColor=white" alt="Adobe XD" />
+</p>
+
+<h3 align="center">🏗️ Software Engineering & Product Development</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/Full--Stack_Development-2563EB?style=for-the-badge" alt="Full Stack Development" />
+  <img src="https://img.shields.io/badge/SaaS_Development-2563EB?style=for-the-badge" alt="SaaS Development" />
+  <img src="https://img.shields.io/badge/ERP_Development-0891B2?style=for-the-badge" alt="ERP Development" />
+  <img src="https://img.shields.io/badge/Multi--Tenant_Architecture-7C3AED?style=for-the-badge" alt="Multi Tenant Architecture" />
+  <img src="https://img.shields.io/badge/Multi--Company_Systems-7C3AED?style=for-the-badge" alt="Multi Company Systems" />
+  <img src="https://img.shields.io/badge/Object--Oriented_Programming-7C3AED?style=for-the-badge" alt="OOP" />
+  <img src="https://img.shields.io/badge/CRUD_Applications-0F766E?style=for-the-badge" alt="CRUD Applications" />
+  <img src="https://img.shields.io/badge/Business_Automation-0891B2?style=for-the-badge" alt="Business Automation" />
+  <img src="https://img.shields.io/badge/Real--World_Applications-16A34A?style=for-the-badge" alt="Real World Applications" />
+  <img src="https://img.shields.io/badge/MERN_Stack-3FA037?style=for-the-badge&logo=mongodb&logoColor=white" alt="MERN Stack" />
+  <img src="https://img.shields.io/badge/SEO-0F766E?style=for-the-badge" alt="SEO" />
+</p>
+
+<!-- ====================================================== -->
+<!-- SECTION 2: CURRENTLY EXPANDING TECHNICAL SKILLS -->
+<!-- ====================================================== -->
+
+<h2 align="center">📚 Currently Expanding My Technical Skills</h2>
+
+<p align="center">
+  Continuously advancing my Software Engineering knowledge through
+  HDSE & ACCP AI+ education, technical exploration, and practical experimentation.
+  Focused on expanding my capabilities with modern programming languages,
+  frameworks, application architectures, and emerging technologies.
+</p>
+
+<h3 align="center">📖 Programming Languages & Frameworks</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white" alt="C Sharp" />
+  <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular" />
+  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET" />
+</p>
+
+<h3 align="center">🗄️ Additional Database Technologies</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="Microsoft SQL Server" />
+</p>
+
+<h3 align="center">🎨 Additional Frontend Technologies</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/Material_UI-007FFF?style=for-the-badge&logo=mui&logoColor=white" alt="Material UI" />
+</p>
+
+<h3 align="center">🤖 Advanced AI & Computing Concepts</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/Machine_Learning-16A34A?style=for-the-badge" alt="Machine Learning" />
+  <img src="https://img.shields.io/badge/Advanced_AI_Concepts-9333EA?style=for-the-badge" alt="Advanced AI Concepts" />
+</p>
+
+<p align="center">
+  <i>Always learning, continuously improving, and transforming knowledge into practical software products.</i>
+</p>
+
+---
+
+<h2 align="center">🧪 Projects &amp; Practical Work</h2>
+
+<h3 align="center">🍖 Shaheen Shinwari Restaurant Website</h3>
+<p align="center">
+  A restaurant ordering website with a complete menu, cart, delivery/pickup/dine-in checkout,
+  WhatsApp ordering, English/Urdu support, and an installable PWA experience.
+</p>
+<p align="center">
+  <a href="https://bilawal-shah-dev.github.io/shaheen-shinwari/">
+    <img src="https://img.shields.io/badge/Live%20Website-Open%20Project-16A34A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Shaheen Shinwari website" />
+  </a>
+  <a href="https://github.com/Bilawal-shah-dev/shaheen-shinwari">
+    <img src="https://img.shields.io/badge/GitHub-View%20Source-181717?style=for-the-badge&logo=github&logoColor=white" alt="Shaheen Shinwari source code" />
+  </a>
+</p>
+<p align="center">
+  <a href="https://github.com/Bilawal-shah-dev/shaheen-shinwari">
+     <img width="1348" height="592" alt="image" src="https://github.com/user-attachments/assets/90111b10-45d7-457c-83b3-9885a8ec52f1"  alt="Shaheen Shinwari Website page preview"  />
+  </a>
+
+
+
+<h3 align="center">📝 Laravel Todo Application</h3>
+<p align="center">A task-management application demonstrating Laravel backend development and CRUD operations.</p>
+<p align="center">
+  <a href="https://github.com/Bilawal-shah-dev/Todo-App">
+    <img src="https://img.shields.io/badge/GitHub-View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Todo App repository" />
+  </a>
+</p>
+<p align="center">
+  <a href="https://github.com/Bilawal-shah-dev/Todo-App">
+    <img width="840" src="https://github.com/user-attachments/assets/1d66e0ed-92a6-491a-bce8-a00aeaeb27ee" alt="Laravel Todo App page preview" />
+  </a>
+</p>
+
+<h3 align="center">🐾 FurEver Care — Pet Care Website</h3>
+<p align="center">A responsive, multi-page website concept for pet-care services, built with HTML, CSS, and JavaScript.</p>
+<p align="center">
+  <a href="https://bilawal-shah-dev.github.io/FurEver-Care">
+    <img src="https://img.shields.io/badge/Live%20Website-Open%20Project-16A34A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open FurEver Care website" />
+  </a>
+  <a href="https://github.com/Bilawal-shah-dev/FurEver-Care">
+    <img src="https://img.shields.io/badge/GitHub-View%20Source-181717?style=for-the-badge&logo=github&logoColor=white" alt="FurEver Care source code" />
+  </a>
+</p>
+<p align="center">
+  <a href="https://bilawal-shah-dev.github.io/FurEver-Care">
+    <img width="100%" src="https://github.com/user-attachments/assets/02cad24a-a7b9-43d3-8f7d-9d36ece9c0d7" alt="FurEver Care website page preview" />
+  </a>
+</p>
+
+---
+
+
 <h2 align="center">🏗️ Three Main Products I'm Building</h2>
 
 <p align="center">
@@ -181,152 +428,6 @@ finances, and operations — with a system that can grow alongside their organiz
 <p align="center">
   <b>Vision:</b> Bring communication, entertainment, education, development, freelancing,
   AI, and digital infrastructure together in one connected platform.
-</p>
-
----
-
-<h2 align="center">💚 Helping People &amp; Businesses Go Digital</h2>
-<h3 align="center">Free Websites for Small Businesses — A Digitalization Initiative</h3>
-
-<p align="center">
-  I also want to use my development skills to help people and small businesses establish their digital presence.
-  Many shops, restaurants, bakeries, salons, and local businesses have something valuable to offer,
-  but do not yet have a website or an easy way to present themselves online.
-</p>
-
-<p align="center">
-  As my way of contributing, I offer to design and build websites <b>free of charge</b> for small businesses.
-  The aim is to help more people get online, reach customers, present their work professionally,
-  and take the next step towards digital growth.
-</p>
-
-<p align="center"><b>How it works</b></p>
-
-<p align="center">
-  1. 📩 Share your business name and what you do.<br />
-  2. 🖼️ Provide your logo, photos, menu or price list, and contact details.<br />
-  3. 🛠️ I design and develop the website and share a preview.<br />
-  4. 🌐 After your approval, the website can be published online.
-</p>
-
-<p align="center">
-  <a href="mailto:Bilawalshah78924@gmail.com?subject=Free%20website%20for%20my%20business&body=Hi%20Bilawal%2C%0A%0ABusiness%20name%3A%0AWhat%20my%20business%20does%3A%0ACity%2FArea%3A%0AContact%20details%3A">
-    <img src="https://img.shields.io/badge/Request%20a%20Free%20Website-Email%20Me-F97316?style=for-the-badge&logo=gmail&logoColor=white" alt="Request a free website" />
-  </a>
-</p>
-
-<p align="center">
-  <sub>The website design and development are free. A custom domain, paid hosting, or other third-party services may have separate costs, which should be agreed with the business owner.</sub>
-</p>
-
-<p align="center"><b>My belief:</b> Digitalization should create opportunities for everyone — not only large companies.</p>
-
----
-
-<h2 align="center">🛠️ Technologies I Work With</h2>
-
-<p align="center">
-  I work across frontend, backend, databases, and full-stack application development.
-  I keep learning and choosing tools according to the needs of the products I'm building.
-</p>
-
-<h3 align="center">Frontend</h3>
-<p align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
-</p>
-
-<h3 align="center">Backend &amp; Frameworks</h3>
-<p align="center">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
-  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
-</p>
-
-<h3 align="center">Databases &amp; Data</h3>
-<p align="center">
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white" alt="JSON" />
-  <img src="https://img.shields.io/badge/XML-FF6600?style=for-the-badge&logo=xml&logoColor=white" alt="XML" />
-</p>
-
-<h3 align="center">Stacks, Tools &amp; Workflow</h3>
-<p align="center">
-  <img src="https://img.shields.io/badge/MERN%20Stack-3FA037?style=for-the-badge&logo=mongodb&logoColor=white" alt="MERN stack" />
-  <img src="https://img.shields.io/badge/REST%20APIs-0F766E?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST APIs" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code" />
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
-  <img src="https://img.shields.io/badge/pnpm-F69220?style=for-the-badge&logo=pnpm&logoColor=white" alt="pnpm" />
-</p>
-
-<p align="center">
-  <b>Areas I build in:</b> Full-stack applications · SaaS platforms · Multi-tenant systems · Database design ·
-  API development · Authentication &amp; authorization · Business automation · Responsive interfaces ·
-  Real-time product concepts · AI-powered features
-</p>
-
----
-
-<h2 align="center">🧪 Other Projects &amp; Practical Work</h2>
-
-<h3 align="center">🍖 Shaheen Shinwari Restaurant Website</h3>
-<p align="center">
-  A restaurant ordering website with a complete menu, cart, delivery/pickup/dine-in checkout,
-  WhatsApp ordering, English/Urdu support, and an installable PWA experience.
-</p>
-<p align="center">
-  <a href="https://bilawal-shah-dev.github.io/shaheen-shinwari/">
-    <img src="https://img.shields.io/badge/Live%20Website-Open%20Project-16A34A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Shaheen Shinwari website" />
-  </a>
-  <a href="https://github.com/Bilawal-shah-dev/shaheen-shinwari">
-    <img src="https://img.shields.io/badge/GitHub-View%20Source-181717?style=for-the-badge&logo=github&logoColor=white" alt="Shaheen Shinwari source code" />
-  </a>
-</p>
-<p align="center">
-  <a href="https://github.com/Bilawal-shah-dev/shaheen-shinwari">
-     <img width="1348" height="592" alt="image" src="https://github.com/user-attachments/assets/90111b10-45d7-457c-83b3-9885a8ec52f1"  alt="Shaheen Shinwari Website page preview"  />
-  </a>
-
-
-
-<h3 align="center">📝 Laravel Todo Application</h3>
-<p align="center">A task-management application demonstrating Laravel backend development and CRUD operations.</p>
-<p align="center">
-  <a href="https://github.com/Bilawal-shah-dev/Todo-App">
-    <img src="https://img.shields.io/badge/GitHub-View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Todo App repository" />
-  </a>
-</p>
-<p align="center">
-  <a href="https://github.com/Bilawal-shah-dev/Todo-App">
-    <img width="840" src="https://github.com/user-attachments/assets/1d66e0ed-92a6-491a-bce8-a00aeaeb27ee" alt="Laravel Todo App page preview" />
-  </a>
-</p>
-
-<h3 align="center">🐾 FurEver Care — Pet Care Website</h3>
-<p align="center">A responsive, multi-page website concept for pet-care services, built with HTML, CSS, and JavaScript.</p>
-<p align="center">
-  <a href="https://bilawal-shah-dev.github.io/FurEver-Care">
-    <img src="https://img.shields.io/badge/Live%20Website-Open%20Project-16A34A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open FurEver Care website" />
-  </a>
-  <a href="https://github.com/Bilawal-shah-dev/FurEver-Care">
-    <img src="https://img.shields.io/badge/GitHub-View%20Source-181717?style=for-the-badge&logo=github&logoColor=white" alt="FurEver Care source code" />
-  </a>
-</p>
-<p align="center">
-  <a href="https://bilawal-shah-dev.github.io/FurEver-Care">
-    <img width="100%" src="https://github.com/user-attachments/assets/02cad24a-a7b9-43d3-8f7d-9d36ece9c0d7" alt="FurEver Care website page preview" />
-  </a>
 </p>
 
 ---
